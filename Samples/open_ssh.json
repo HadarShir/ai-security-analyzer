@@ -1,0 +1,6 @@
+{
+  "security_group": {
+    "port": 22,
+    "source": "0.0.0.0/0"
+  }
+}
